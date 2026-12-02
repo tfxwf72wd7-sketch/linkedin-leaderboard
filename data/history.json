@@ -7559,16 +7559,16 @@
       "scraped_at": "2026-12-01T01:38:19+00:00"
     },
     "2026-12-02": {
-      "alex": 0.0,
-      "liz": 2.0,
+      "alex": 1.5,
+      "liz": 6.5,
       "source": "scraped",
-      "complete": false,
+      "complete": true,
       "detail": {
         "tango": {
-          "alex_time": null,
-          "liz_time": null,
+          "alex_time": 45,
+          "liz_time": 27,
           "alex_pts": 0.0,
-          "liz_pts": 0.0
+          "liz_pts": 1.0
         },
         "zip": {
           "alex_time": 16,
@@ -7577,45 +7577,45 @@
           "liz_pts": 1.0
         },
         "queens": {
-          "alex_time": null,
-          "liz_time": null,
+          "alex_time": 69,
+          "liz_time": 39,
           "alex_pts": 0.0,
-          "liz_pts": 0.0
+          "liz_pts": 1.0
         },
         "mini-sudoku": {
-          "alex_time": null,
-          "liz_time": null,
+          "alex_time": 66,
+          "liz_time": 62,
           "alex_pts": 0.0,
-          "liz_pts": 0.0
+          "liz_pts": 1.0
         },
         "crossclimb": {
-          "alex_time": null,
-          "liz_time": null,
-          "alex_pts": 0.0,
+          "alex_time": 122,
+          "liz_time": 162,
+          "alex_pts": 1.0,
           "liz_pts": 0.0
         },
         "patches": {
-          "alex_time": null,
-          "liz_time": null,
+          "alex_time": 35,
+          "liz_time": 22,
           "alex_pts": 0.0,
-          "liz_pts": 0.0
+          "liz_pts": 1.0
         },
         "pinpoint": {
-          "alex_rank": null,
-          "liz_rank": null,
-          "alex_pts": 0.0,
-          "liz_pts": 0.0
+          "alex_rank": 3,
+          "liz_rank": 3,
+          "alex_pts": 0.5,
+          "liz_pts": 0.5
         },
         "total-time": {
-          "alex_total_seconds": 16,
-          "liz_total_seconds": 6,
-          "alex_missing": 5,
-          "liz_missing": 5,
+          "alex_total_seconds": 353,
+          "liz_total_seconds": 318,
+          "alex_missing": 0,
+          "liz_missing": 0,
           "alex_pts": 0.0,
           "liz_pts": 1.0
         }
       },
-      "scraped_at": "2026-12-02T10:34:26+00:00"
+      "scraped_at": "2026-12-02T11:50:38+00:00"
     }
   },
   "published": {
@@ -7739,6 +7739,7 @@
     "2026-11-28": "final",
     "2026-11-29": "final",
     "2026-11-30": "final",
-    "2026-12-01": "final"
+    "2026-12-01": "final",
+    "2026-12-02": "final"
   }
 }

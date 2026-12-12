@@ -8031,63 +8031,63 @@
       "scraped_at": "2026-12-11T14:18:21+00:00"
     },
     "2026-12-12": {
-      "alex": 6.0,
-      "liz": 2.0,
+      "alex": 3.0,
+      "liz": 5.0,
       "source": "scraped",
       "complete": true,
       "detail": {
         "tango": {
-          "alex_time": 30,
-          "liz_time": 37,
-          "alex_pts": 1.0,
-          "liz_pts": 0.0
+          "alex_time": 29,
+          "liz_time": 26,
+          "alex_pts": 0.0,
+          "liz_pts": 1.0
         },
         "zip": {
-          "alex_time": 16,
-          "liz_time": 13,
-          "alex_pts": 0.0,
-          "liz_pts": 1.0
+          "alex_time": 19,
+          "liz_time": 56,
+          "alex_pts": 1.0,
+          "liz_pts": 0.0
         },
         "queens": {
-          "alex_time": 28,
-          "liz_time": 45,
-          "alex_pts": 1.0,
-          "liz_pts": 0.0
-        },
-        "mini-sudoku": {
-          "alex_time": 71,
-          "liz_time": 60,
+          "alex_time": 138,
+          "liz_time": 84,
           "alex_pts": 0.0,
           "liz_pts": 1.0
         },
-        "crossclimb": {
-          "alex_time": 101,
-          "liz_time": 120,
+        "mini-sudoku": {
+          "alex_time": 88,
+          "liz_time": 160,
           "alex_pts": 1.0,
           "liz_pts": 0.0
+        },
+        "crossclimb": {
+          "alex_time": 132,
+          "liz_time": 50,
+          "alex_pts": 0.0,
+          "liz_pts": 1.0
         },
         "patches": {
-          "alex_time": 11,
-          "liz_time": 14,
-          "alex_pts": 1.0,
-          "liz_pts": 0.0
+          "alex_time": 72,
+          "liz_time": 31,
+          "alex_pts": 0.0,
+          "liz_pts": 1.0
         },
         "pinpoint": {
-          "alex_rank": 3,
-          "liz_rank": 4,
+          "alex_rank": 1,
+          "liz_rank": 3,
           "alex_pts": 1.0,
           "liz_pts": 0.0
         },
         "total-time": {
-          "alex_total_seconds": 257,
-          "liz_total_seconds": 289,
+          "alex_total_seconds": 478,
+          "liz_total_seconds": 407,
           "alex_missing": 0,
           "liz_missing": 0,
-          "alex_pts": 1.0,
-          "liz_pts": 0.0
+          "alex_pts": 0.0,
+          "liz_pts": 1.0
         }
       },
-      "scraped_at": "2026-12-12T05:39:02+00:00"
+      "scraped_at": "2026-12-12T13:25:00+00:00"
     }
   },
   "published": {

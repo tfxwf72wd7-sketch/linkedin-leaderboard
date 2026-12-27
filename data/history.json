@@ -8857,7 +8857,7 @@
       "scraped_at": "2026-12-26T21:37:03+00:00"
     },
     "2026-12-27": {
-      "alex": 7.0,
+      "alex": 8.0,
       "liz": 0.0,
       "source": "scraped",
       "complete": false,
@@ -8887,9 +8887,9 @@
           "liz_pts": 0.0
         },
         "crossclimb": {
-          "alex_time": null,
+          "alex_time": 72,
           "liz_time": null,
-          "alex_pts": 0.0,
+          "alex_pts": 1.0,
           "liz_pts": 0.0
         },
         "patches": {
@@ -8905,15 +8905,15 @@
           "liz_pts": 0.0
         },
         "total-time": {
-          "alex_total_seconds": 469,
+          "alex_total_seconds": 541,
           "liz_total_seconds": null,
-          "alex_missing": 1,
+          "alex_missing": 0,
           "liz_missing": 6,
           "alex_pts": 1.0,
           "liz_pts": 0.0
         }
       },
-      "scraped_at": "2026-12-27T17:56:17+00:00"
+      "scraped_at": "2026-12-27T21:03:39+00:00"
     }
   },
   "published": {

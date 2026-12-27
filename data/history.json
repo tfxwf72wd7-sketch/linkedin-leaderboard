@@ -8857,63 +8857,63 @@
       "scraped_at": "2026-12-26T21:37:03+00:00"
     },
     "2026-12-27": {
-      "alex": 8.0,
-      "liz": 0.0,
+      "alex": 5.0,
+      "liz": 3.0,
       "source": "scraped",
-      "complete": false,
+      "complete": true,
       "detail": {
         "tango": {
           "alex_time": 64,
-          "liz_time": null,
-          "alex_pts": 1.0,
-          "liz_pts": 0.0
+          "liz_time": 60,
+          "alex_pts": 0.0,
+          "liz_pts": 1.0
         },
         "zip": {
           "alex_time": 19,
-          "liz_time": null,
+          "liz_time": 69,
           "alex_pts": 1.0,
           "liz_pts": 0.0
         },
         "queens": {
           "alex_time": 269,
-          "liz_time": null,
+          "liz_time": 501,
           "alex_pts": 1.0,
           "liz_pts": 0.0
         },
         "mini-sudoku": {
           "alex_time": 93,
-          "liz_time": null,
+          "liz_time": 100,
           "alex_pts": 1.0,
           "liz_pts": 0.0
         },
         "crossclimb": {
           "alex_time": 72,
-          "liz_time": null,
-          "alex_pts": 1.0,
-          "liz_pts": 0.0
+          "liz_time": 42,
+          "alex_pts": 0.0,
+          "liz_pts": 1.0
         },
         "patches": {
           "alex_time": 24,
-          "liz_time": null,
-          "alex_pts": 1.0,
-          "liz_pts": 0.0
+          "liz_time": 20,
+          "alex_pts": 0.0,
+          "liz_pts": 1.0
         },
         "pinpoint": {
           "alex_rank": 3,
-          "liz_rank": null,
+          "liz_rank": 4,
           "alex_pts": 1.0,
           "liz_pts": 0.0
         },
         "total-time": {
           "alex_total_seconds": 541,
-          "liz_total_seconds": null,
+          "liz_total_seconds": 792,
           "alex_missing": 0,
-          "liz_missing": 6,
+          "liz_missing": 0,
           "alex_pts": 1.0,
           "liz_pts": 0.0
         }
       },
-      "scraped_at": "2026-12-27T21:03:39+00:00"
+      "scraped_at": "2026-12-27T22:03:16+00:00"
     }
   },
   "published": {
@@ -9057,6 +9057,7 @@
     "2026-12-21": "final",
     "2026-12-22": "final",
     "2026-12-23": "final",
-    "2026-12-24": "final"
+    "2026-12-24": "final",
+    "2026-12-27": "final"
   }
 }

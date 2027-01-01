@@ -9150,6 +9150,65 @@
         }
       },
       "scraped_at": "2026-12-31T00:36:22+00:00"
+    },
+    "2027-01-01": {
+      "alex": 6.5,
+      "liz": 1.5,
+      "source": "scraped",
+      "complete": true,
+      "detail": {
+        "tango": {
+          "alex_time": 29,
+          "liz_time": 40,
+          "alex_pts": 1.0,
+          "liz_pts": 0.0
+        },
+        "zip": {
+          "alex_time": 9,
+          "liz_time": 30,
+          "alex_pts": 1.0,
+          "liz_pts": 0.0
+        },
+        "queens": {
+          "alex_time": 77,
+          "liz_time": 68,
+          "alex_pts": 0.0,
+          "liz_pts": 1.0
+        },
+        "mini-sudoku": {
+          "alex_time": 48,
+          "liz_time": 68,
+          "alex_pts": 1.0,
+          "liz_pts": 0.0
+        },
+        "crossclimb": {
+          "alex_time": 53,
+          "liz_time": 120,
+          "alex_pts": 1.0,
+          "liz_pts": 0.0
+        },
+        "patches": {
+          "alex_time": 16,
+          "liz_time": 28,
+          "alex_pts": 1.0,
+          "liz_pts": 0.0
+        },
+        "pinpoint": {
+          "alex_rank": 1,
+          "liz_rank": 1,
+          "alex_pts": 0.5,
+          "liz_pts": 0.5
+        },
+        "total-time": {
+          "alex_total_seconds": 232,
+          "liz_total_seconds": 354,
+          "alex_missing": 0,
+          "liz_missing": 0,
+          "alex_pts": 1.0,
+          "liz_pts": 0.0
+        }
+      },
+      "scraped_at": "2027-01-01T13:17:17+00:00"
     }
   },
   "published": {
@@ -9298,6 +9357,7 @@
     "2026-12-28": "final",
     "2026-12-29": "final",
     "2026-12-30": "final",
-    "2026-12-31": "final"
+    "2026-12-31": "final",
+    "2027-01-01": "final"
   }
 }
